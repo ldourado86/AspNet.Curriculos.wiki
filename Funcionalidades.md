@@ -10,12 +10,16 @@ Essa página registra o levantamento de possíveis funcionalidades a serem imple
 # Histórias de Usuário
 
 > Um recrutador
+
 > Quer realizar uma busca geral (Google)
+
 > Para reduzir suas opções (Economia de Tempo)
+
  
 > Um recrutador
 > Quer refinar sua busca geral (critérios específicos)
 > Para encontrar candidato ideal
+
 
 > Um recrutador
 > Desejar salvar critérios de busca previamente utilizados por ele
